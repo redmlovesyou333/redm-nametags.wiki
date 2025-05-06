@@ -1,4 +1,4 @@
-**# redm-nametags**
+# **# redm-nametags**
 
 A highly customizable, performance-friendly nametag script for RedM, designed for both immersion and clarity.
 
