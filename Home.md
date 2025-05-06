@@ -10,7 +10,7 @@ My work is fueled by passion and focused on open sourcing and making the RedM co
 
 **Extensive Config:**
 
-**### Configurable Keybind:**
+**Configurable Keybind:**
 Optionally require holding a key (default: Z) to show nametags, or always display them.
 
 **Fade In and Out:**
