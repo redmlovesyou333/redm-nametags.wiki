@@ -2,6 +2,8 @@
 
 A highly customizable, performance-friendly nametag script for RedM, designed for both immersion and clarity.
 
+<img width="517" alt="image" src="https://github.com/user-attachments/assets/22c20d52-b278-4d01-bff4-add3c2446411" />
+
 All of my scripts are free use, you can use it for anything! WITH the exception of no selling, paywalls, or any other form of monetization, and encryption.
 
 My work is fueled by passion and focused on open sourcing and making the RedM community a better place!
